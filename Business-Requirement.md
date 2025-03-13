@@ -14,3 +14,6 @@ Key Features:
 ✅ Track your progress towards reading goals 
 
 Stay in control of your reading journey with ShelfMate – your bookshelf’s best friend!
+
+# Constraints
+The only constraint for this project is that you have to use dotnet version 8 and produce a console project as the user interface.
