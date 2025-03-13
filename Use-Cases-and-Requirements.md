@@ -1,4 +1,4 @@
-### 1. Track Reading Progress (Page Number Input)  
+# UC1: Track Reading Progress (Page Number Input)  
 **Purpose:** Allow the user to track where they left off in a book.  
 **User:** Any user of the app  
 **Description:**  
@@ -15,7 +15,7 @@
 
 ---
 
-### 2. Add a Book to the “Books to Read” List  
+# UC2: Add a Book to the “Books to Read” List  
 **Purpose:** Enable the user to track new books they want to read.  
 **User:** Any user of the app  
 **Description:**  
@@ -34,7 +34,7 @@
 
 ---
 
-### 3. Mark a Book as “Finished”  
+# UC3: Mark a Book as “Finished”  
 **Purpose:** Allow the user to track books they have completed.  
 **User:** Any user of the app  
 **Description:**  
@@ -51,7 +51,7 @@
 
 ---
 
-### 4. Track Owned Books  
+# UC4: Track Owned Books  
 **Purpose:** Help the user keep track of books they own to avoid duplicates.  
 **User:** Any user of the app  
 **Description:**  
@@ -68,7 +68,7 @@
 
 ---
 
-### 5. Track “Currently Reading” Books  
+# UC5: Track “Currently Reading” Books  
 **Purpose:** Help the user differentiate between books they own and books they are actively reading.  
 **User:** Any user of the app  
 **Description:**  
@@ -84,7 +84,7 @@
 
 ---
 
-### 6. Search for a Book  
+# UC6: Search for a Book  
 **Purpose:** Help the user quickly find a book in their collection.  
 **User:** Any user of the app  
 **Description:**  
@@ -99,7 +99,7 @@
 
 ---
 
-### 7. Sorting & Filtering Books  
+# UC7: Sorting & Filtering Books  
 **Purpose:** Allow the user to organize their book lists effectively.  
 **User:** Any user of the app  
 **Description:**  
@@ -114,7 +114,7 @@
 
 ---
 
-### 8. Take Notes & Highlight Books  
+# UC8: Take Notes & Highlight Books  
 **Purpose:** Let the user write personal notes or highlight passages in their books.  
 **User:** Any user of the app  
 **Description:**  
@@ -129,7 +129,7 @@
 
 ---
 
-### 9. Set a Reading Challenge  
+# UC9: Set a Reading Challenge  
 **Purpose:** Encourage the user to set and track a yearly reading goal.  
 **User:** Any user of the app  
 **Description:**  
