@@ -7,7 +7,7 @@
 - The app saves the progress, allowing them to resume reading later.  
 
 #### Functional Requirements:  
-- **FR8: Page Tracking** – The user can input the last page number read for a book.  
+- [**FR8: Page Tracking**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/8) – The user can input the last page number read for a book.  
 - **FR9: View Page Progress** – The user can view the last page number entered for books.  
 
 #### Non-Functional Requirement:  
@@ -26,7 +26,7 @@
 #### Functional Requirements:  
 - [**FR1: Book Entry**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/1) – The user can input the Title, Author, and optionally ISBN for books.  
 - [**FR4: To-Read Tracking**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/4) – The user can flag a book as “To Read.”  
-- **FR5: To-Read List** – The user can view a list of books flagged as “To Read.”  
+- [**FR5: To-Read List**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/5) – The user can view a list of books flagged as “To Read.”  
 - **FR10: Editing & Deleting Books** – The user can modify book details or remove them if needed.  
 
 #### Non-Functional Requirement:  
@@ -43,8 +43,8 @@
 - The book is moved to the “Finished” section, updating their reading history.  
 
 #### Functional Requirements:  
-- **FR6: Mark as Finished** – The user can flag a book as “Finished.”  
-- **FR7: Finished Books List** – The user can view a list of books flagged as “Finished.”  
+- [**FR6: Mark as Finished**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/6) – The user can flag a book as “Finished.”  
+- [**FR7: Finished Books List**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/7) – The user can view a list of books flagged as “Finished.”  
 
 #### Non-Functional Requirement:  
 - **NFR3: Availability & Reliability** – The app should maintain 99.9% uptime.  
