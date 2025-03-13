@@ -25,7 +25,7 @@
 
 #### Functional Requirements:  
 - [**FR1: Book Entry**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/1) – The user can input the Title, Author, and optionally ISBN for books.  
-- **FR4: To-Read Tracking** – The user can flag a book as “To Read.”  
+- [**FR4: To-Read Tracking**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/4) – The user can flag a book as “To Read.”  
 - **FR5: To-Read List** – The user can view a list of books flagged as “To Read.”  
 - **FR10: Editing & Deleting Books** – The user can modify book details or remove them if needed.  
 
@@ -60,8 +60,8 @@
 - This allows them to check their collection before purchasing new books.  
 
 #### Functional Requirements:  
-- **FR2: Book Ownership Tracking** – The user can flag a book as “Already Owned.”  
-- **FR3: Owned Books List** – The user can view a list of books flagged as “Already Owned.”  
+- [**FR2: Book Ownership Tracking**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/2) – The user can flag a book as “Already Owned.”  
+- [**FR3: Owned Books List**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/3) – The user can view a list of books flagged as “Already Owned.”  
 
 #### Non-Functional Requirement:  
 - **NFR4: Data Integrity & Loss Prevention** – The app should maintain a two-sigma level of data accuracy (99.73% reliability).  
