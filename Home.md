@@ -1,3 +1,6 @@
+# Scenario - A Day in the Life of Sam
+
+
 # ShelfMate 📚
 Your Personal Book Tracker – Simple, Smart, and Organized
 
