@@ -24,7 +24,7 @@
 - The book is stored in their “Books to Read” list for future reference.  
 
 #### Functional Requirements:  
-- **FR1: Book Entry** – The user can input the Title, Author, and optionally ISBN for books.  
+- [**FR1: Book Entry**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/1) – The user can input the Title, Author, and optionally ISBN for books.  
 - **FR4: To-Read Tracking** – The user can flag a book as “To Read.”  
 - **FR5: To-Read List** – The user can view a list of books flagged as “To Read.”  
 - **FR10: Editing & Deleting Books** – The user can modify book details or remove them if needed.  
