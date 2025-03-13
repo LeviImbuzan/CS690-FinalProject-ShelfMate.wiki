@@ -8,7 +8,7 @@
 
 #### Functional Requirements:  
 - [**FR8: Page Tracking**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/8) – The user can input the last page number read for a book.  
-- **FR9: View Page Progress** – The user can view the last page number entered for books.  
+- [**FR9: View Page Progress**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/9) – The user can view the last page number entered for books.  
 
 #### Non-Functional Requirement:  
 - **NFR1: Performance** – Data entry and updates should have a response time of ≤ 2 seconds.  
@@ -27,7 +27,7 @@
 - [**FR1: Book Entry**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/1) – The user can input the Title, Author, and optionally ISBN for books.  
 - [**FR4: To-Read Tracking**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/4) – The user can flag a book as “To Read.”  
 - [**FR5: To-Read List**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/5) – The user can view a list of books flagged as “To Read.”  
-- **FR10: Editing & Deleting Books** – The user can modify book details or remove them if needed.  
+- [**FR10: Editing & Deleting Books**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/10) – The user can modify book details or remove them if needed.  
 
 #### Non-Functional Requirement:  
 - **NFR2: Intuitive UI** – The app must be easy to navigate and require minimal learning.  
@@ -91,8 +91,8 @@
 - They can view this list separately from “To Read” and “Finished” books.  
 
 #### Functional Requirements:  
-- **FR11: Currently Reading Tracking** – The user can flag a book as “Currently Reading.”  
-- **FR12: Currently Reading List** – The user can view a list of books flagged as “Currently Reading.”  
+- [**FR11: Currently Reading Tracking*](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/11)* – The user can flag a book as “Currently Reading.”  
+- [**FR12: Currently Reading List**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/12) – The user can view a list of books flagged as “Currently Reading.”  
 
 #### Non-Functional Requirement:  
 - **NFR6: Stability** – The app should not freeze more than twice per 1,000 runs.  
