@@ -11,7 +11,7 @@
 - [**FR9: View Page Progress**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/9) – The user can view the last page number entered for books.  
 
 #### Non-Functional Requirement:  
-- **NFR1: Performance** – Data entry and updates should have a response time of ≤ 2 seconds.  
+- [**NFR1: Performance**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/17) – Data entry and updates should have a response time of ≤ 2 seconds.  
 
 ---
 
@@ -30,7 +30,7 @@
 - [**FR10: Editing & Deleting Books**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/10) – The user can modify book details or remove them if needed.  
 
 #### Non-Functional Requirement:  
-- **NFR2: Intuitive UI** – The app must be easy to navigate and require minimal learning.  
+- [**NFR2: Intuitive UI**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/18) – The app must be easy to navigate and require minimal learning.  
 
 ---
 
@@ -47,7 +47,7 @@
 - [**FR7: Finished Books List**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/7) – The user can view a list of books flagged as “Finished.”  
 
 #### Non-Functional Requirement:  
-- **NFR3: Availability & Reliability** – The app should maintain 99.9% uptime.  
+- [**NFR3: Availability & Reliability**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/21) – The app should maintain 99.9% uptime.  
 
 ---
 
