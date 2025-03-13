@@ -68,7 +68,23 @@
 
 ---
 
-### 5. Search for a Book  
+### 5. Track “Currently Reading” Books  
+**Purpose:** Help the user differentiate between books they own and books they are actively reading.  
+**User:** Any user of the app  
+**Description:**  
+- The user marks books they are actively reading with a “Currently Reading” status.  
+- They can view this list separately from “To Read” and “Finished” books.  
+
+#### Functional Requirements:  
+- [**FR11: Currently Reading Tracking**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/11)* – The user can flag a book as “Currently Reading.”  
+- [**FR12: Currently Reading List**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/12) – The user can view a list of books flagged as “Currently Reading.”  
+
+#### Non-Functional Requirement:  
+- **NFR6: Stability** – The app should not freeze more than twice per 1,000 runs. 
+
+---
+
+### 6. Search for a Book  
 **Purpose:** Help the user quickly find a book in their collection.  
 **User:** Any user of the app  
 **Description:**  
@@ -80,22 +96,6 @@
 
 #### Non-Functional Requirement:  
 - **NFR5: Ease of Installation** – The app should be easy to install and set up within 5 minutes.  
-
----
-
-### 6. Track “Currently Reading” Books  
-**Purpose:** Help the user differentiate between books they own and books they are actively reading.  
-**User:** Any user of the app  
-**Description:**  
-- The user marks books they are actively reading with a “Currently Reading” status.  
-- They can view this list separately from “To Read” and “Finished” books.  
-
-#### Functional Requirements:  
-- [**FR11: Currently Reading Tracking*](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/11)* – The user can flag a book as “Currently Reading.”  
-- [**FR12: Currently Reading List**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/12) – The user can view a list of books flagged as “Currently Reading.”  
-
-#### Non-Functional Requirement:  
-- **NFR6: Stability** – The app should not freeze more than twice per 1,000 runs.  
 
 ---
 
