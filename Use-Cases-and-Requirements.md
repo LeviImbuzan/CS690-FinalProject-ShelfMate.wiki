@@ -92,7 +92,7 @@
 - The app returns the book's status (Owned, To Read, Currently Reading, or Finished).  
 
 #### Functional Requirement:  
-- **FR13: Book Search** – The user can search for a book in their list and return its status.  
+- [**FR13: Book Search**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/13) – The user can search for a book in their list and return its status.  
 
 #### Non-Functional Requirement:  
 - **NFR5: Ease of Installation** – The app should be easy to install and set up within 5 minutes.  
@@ -107,7 +107,7 @@
 - Filters let them quickly view books based on specific categories.  
 
 #### Functional Requirement:  
-- **FR14: Sorting & Filtering Options** – The user can organize book lists by author, genre, or status.  
+- [**FR14: Sorting & Filtering Options**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/14) – The user can organize book lists by author, genre, or status.  
 
 #### Non-Functional Requirement:  
 - **NFR7: Offline Mode** – Users should be able to add/edit books without an internet connection, syncing once online.  
@@ -122,7 +122,7 @@
 - They can highlight specific topics for future reference.  
 
 #### Functional Requirement:  
-- **FR15: Notes & Highlights** – The user can write notes and highlight topics in books.  
+- [**FR15: Notes & Highlights**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/15) – The user can write notes and highlight topics in books.  
 
 #### Non-Functional Requirement:  
 - **NFR8: Scalability** – The app should scale to handle growing data and user base without performance degradation.  
@@ -137,7 +137,7 @@
 - The app tracks their progress and notifies them of milestones.  
 
 #### Functional Requirement:  
-- **FR16: Reading Challenge** – The user can set a yearly reading challenge goal.  
+- [**FR16: Reading Challenge**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/16) – The user can set a yearly reading challenge goal.  
 
 #### Non-Functional Requirement:  
 - **NFR9: Cross-Device Syncing & Compatibility** – The app should support syncing across multiple devices.  
