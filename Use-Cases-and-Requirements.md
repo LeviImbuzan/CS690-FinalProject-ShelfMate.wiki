@@ -64,7 +64,7 @@
 - [**FR3: Owned Books List**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/3) – The user can view a list of books flagged as “Already Owned.”  
 
 #### Non-Functional Requirement:  
-- **NFR4: Data Integrity & Loss Prevention** – The app should maintain a two-sigma level of data accuracy (99.73% reliability).  
+- [**NFR4: Data Integrity & Loss Prevention**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/22) – The app should maintain a two-sigma level of data accuracy (99.73% reliability).  
 
 ---
 
@@ -80,7 +80,7 @@
 - [**FR12: Currently Reading List**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/12) – The user can view a list of books flagged as “Currently Reading.”  
 
 #### Non-Functional Requirement:  
-- **NFR6: Stability** – The app should not freeze more than twice per 1,000 runs. 
+- [**NFR5: Stability**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/23) – The app should not freeze more than twice per 1,000 runs. 
 
 ---
 
@@ -95,7 +95,7 @@
 - [**FR13: Book Search**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/13) – The user can search for a book in their list and return its status.  
 
 #### Non-Functional Requirement:  
-- **NFR5: Ease of Installation** – The app should be easy to install and set up within 5 minutes.  
+- [**NFR6: Ease of Installation**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/24) – The app should be easy to install and set up within 5 minutes.  
 
 ---
 
@@ -110,7 +110,7 @@
 - [**FR14: Sorting & Filtering Options**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/14) – The user can organize book lists by author, genre, or status.  
 
 #### Non-Functional Requirement:  
-- **NFR7: Offline Mode** – Users should be able to add/edit books without an internet connection, syncing once online.  
+- [**NFR7: Offline Mode**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/25) – Users should be able to add/edit books without an internet connection, syncing once online.  
 
 ---
 
@@ -125,7 +125,7 @@
 - [**FR15: Notes & Highlights**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/15) – The user can write notes and highlight topics in books.  
 
 #### Non-Functional Requirement:  
-- **NFR8: Scalability** – The app should scale to handle growing data and user base without performance degradation.  
+- [**NFR8: Scalability**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/26) – The app should scale to handle growing data and user base without performance degradation.  
 
 ---
 
@@ -140,4 +140,4 @@
 - [**FR16: Reading Challenge**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/16) – The user can set a yearly reading challenge goal.  
 
 #### Non-Functional Requirement:  
-- **NFR9: Cross-Device Syncing & Compatibility** – The app should support syncing across multiple devices.  
+- [**NFR9: Cross-Device Syncing & Compatibility**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/27) – The app should support syncing across multiple devices.  
