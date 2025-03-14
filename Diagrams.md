@@ -1,8 +1,22 @@
 # Class Diagram
-
 ![Class Diagram](https://github.com/user-attachments/assets/3b61a8fc-c462-45e5-8ea1-c2ad923ecb66)
 
 # Activity Diagrams
+
+## UC1: Track Reading Progress (Page Number Input)
+![UC1 Activity Diagram](https://github.com/user-attachments/assets/7ad7a66a-d128-4ab8-a2dc-6c067d5d52e9)
+
+## UC2: Add a Book to the “Books to Read” List
+![UC2 Activity Diagram](https://github.com/user-attachments/assets/8109d6b1-3e68-4289-9d4c-c98603dc0731)
+
+## UC3: Mark a Book as “Finished”
+![UC3 Activity Diagram](https://github.com/user-attachments/assets/706030bb-6f1f-4706-9738-e15ecd4230a9)
+
+## UC4: Track Owned Books
+![UC4 Activity Diagram](https://github.com/user-attachments/assets/502e5a34-869d-49c1-915f-76c876430c69)
+
+## UC5: Track “Currently Reading” Books
+![UC5 Activity Diagram](https://github.com/user-attachments/assets/77cb8587-b3cf-4fef-913e-5c05b1f799cd)
 
 # Architecture Diagram
 
