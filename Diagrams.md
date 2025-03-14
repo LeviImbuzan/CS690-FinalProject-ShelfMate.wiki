@@ -21,5 +21,5 @@
 # Architecture Diagram
 ![Software Architecture](https://github.com/user-attachments/assets/ff75c1e2-199a-4eae-a553-5b974cfeee07)
 
-
 # UI Design
+![UI Design](https://github.com/user-attachments/assets/e652979f-54d2-4ad4-a38c-3016f69baaaf)
