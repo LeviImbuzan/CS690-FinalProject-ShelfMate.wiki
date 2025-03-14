@@ -19,5 +19,7 @@
 ![UC5 Activity Diagram](https://github.com/user-attachments/assets/77cb8587-b3cf-4fef-913e-5c05b1f799cd)
 
 # Architecture Diagram
+![Software Architecture](https://github.com/user-attachments/assets/ff75c1e2-199a-4eae-a553-5b974cfeee07)
+
 
 # UI Design
