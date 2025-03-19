@@ -18,7 +18,7 @@
 ## UC5: Track “Currently Reading” Books
 ![UC5 Activity Diagram](https://github.com/user-attachments/assets/77cb8587-b3cf-4fef-913e-5c05b1f799cd)
 
-## [UC6: Search for a Book]
+## UC6: Search for a Book
 ![UC6 Activity Diagram](https://github.com/user-attachments/assets/ce417755-a61a-4eeb-be0c-61f97a5970dc)
 
 # Architecture Diagram
