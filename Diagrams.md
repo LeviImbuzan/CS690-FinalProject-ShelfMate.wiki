@@ -10,13 +10,13 @@
 ![UC2 Activity Diagram](https://github.com/user-attachments/assets/8109d6b1-3e68-4289-9d4c-c98603dc0731)
 
 ## UC3: Mark a Book as “Finished”
-![UC3 Activity Diagram](https://github.com/user-attachments/assets/706030bb-6f1f-4706-9738-e15ecd4230a9)
+![UC3 Activity Diagram](https://github.com/user-attachments/assets/4fef22ae-3a4e-4950-84ec-3fef9831e3d4)
 
 ## UC4: Track Owned Books
 ![UC4 Activity Diagram](https://github.com/user-attachments/assets/502e5a34-869d-49c1-915f-76c876430c69)
 
 ## UC5: Track “Currently Reading” Books
-![UC5 Activity Diagram](https://github.com/user-attachments/assets/77cb8587-b3cf-4fef-913e-5c05b1f799cd)
+![UC5 Activity Diagram](https://github.com/user-attachments/assets/75e51709-9ffa-44b1-9905-bfa907737b2f)
 
 ## UC6: Search for a Book
 ![UC6 Activity Diagram](https://github.com/user-attachments/assets/ce417755-a61a-4eeb-be0c-61f97a5970dc)
