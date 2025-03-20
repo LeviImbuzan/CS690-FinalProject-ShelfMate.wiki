@@ -30,7 +30,7 @@ You can download the project either via the **GitHub Web UI** or **Git CLI**.
 
 ### **2.1 Method 1: Downloading via GitHub Web UI**  
 1. Go to the **ShelfMate GitHub Repository**:  
-   - Visit: `[https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate)`   
+   - Visit: [ShelfMate GitHub Repository](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate)   
 2. Click the **"Code"** button.
 3. Select **"Download ZIP"**.
 4. Extract the downloaded ZIP file to your preferred location.
@@ -45,7 +45,7 @@ You can download the project either via the **GitHub Web UI** or **Git CLI**.
 2. Clone the repository:  
 
    ```sh
-   git clone https://github.com/YOUR-USERNAME/ShelfMate.git
+   git clone https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate.git
    cd ShelfMate
    ```
 
