@@ -10,7 +10,7 @@ Before setting up ShelfMate, ensure you have the following installed:
 
 ### **1.1 System Requirements**  
 - **OS:** Windows, macOS, or Linux  
-- **.NET SDK:** Version 8.0 or later [[Download Here](https://dotnet.microsoft.com/en-us/download))] 
+- **.NET SDK:** Version 8.0 or later [[Download Here](https://dotnet.microsoft.com/en-us/download))
 - **Git:** Installed and configured [[Download Here](https://git-scm.com/downloads)]
 - **Text Editor/IDE:** Visual Studio Code, Visual Studio, or JetBrains Rider (optional)  
 
