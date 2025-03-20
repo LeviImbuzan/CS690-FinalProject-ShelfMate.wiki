@@ -22,7 +22,8 @@
 ![UC6 Activity Diagram](https://github.com/user-attachments/assets/ce417755-a61a-4eeb-be0c-61f97a5970dc)
 
 # Architecture Diagram
-![ShelfMate UI Interface](https://github.com/user-attachments/assets/678e3ee2-aa8f-47bc-a436-eecb9e485b8d)
+![ShelfMate Architecture](https://github.com/user-attachments/assets/60cd7b6e-f3ca-44ac-9bd3-3622949f4f86)
 
 # UI Design
-![UI Design](https://github.com/user-attachments/assets/e652979f-54d2-4ad4-a38c-3016f69baaaf)
+![ShelfMate UI Interface](https://github.com/user-attachments/assets/13429cd2-3fe8-4666-b4d8-ef084d6b350f)
+
