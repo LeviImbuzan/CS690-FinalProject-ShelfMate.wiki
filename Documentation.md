@@ -78,17 +78,7 @@ The application should now launch, displaying the **ShelfMate Console UI**.
 
 ---
 
-## **4. Using ShelfMate**  
-
-Once running, follow the interactive console prompts to:  
-- **Add books**  
-- **View books by status**  
-- **Update book status**  
-- **Save and update page numbers**  
-
----
-
-## **5. Updating ShelfMate**  
+## **4. Updating ShelfMate**  
 
 ### **5.1 If Downloaded via ZIP**  
 To get the latest version:  
@@ -112,7 +102,7 @@ git pull origin main
 
 ---
 
-## **6. Troubleshooting**  
+## **5. Troubleshooting**  
 
 ### **Issue: .NET Not Recognized**  
 If `dotnet` is not recognized, ensure the .NET SDK is installed and added to the system path.
