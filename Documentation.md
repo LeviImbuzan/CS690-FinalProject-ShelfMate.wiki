@@ -10,7 +10,7 @@ Before setting up ShelfMate, ensure you have the following installed:
 
 ### **1.1 System Requirements**  
 - **OS:** Windows, macOS, or Linux  
-- **.NET SDK:** Version 6.0 or later ([[Download Here](https://dotnet.microsoft.com/en-us/download)](https://dotnet.microsoft.com/en-us/download))  
+- **.NET SDK:** Version 8.0 or later ([[Download Here](https://dotnet.microsoft.com/en-us/download)](https://dotnet.microsoft.com/en-us/download))  
 - **Git:** Installed and configured ([[Download Here](https://git-scm.com/downloads)](https://git-scm.com/downloads))  
 - **Text Editor/IDE:** Visual Studio Code, Visual Studio, or JetBrains Rider (optional)  
 
@@ -30,7 +30,7 @@ You can download the project either via the **GitHub Web UI** or **Git CLI**.
 
 ### **2.1 Method 1: Downloading via GitHub Web UI**  
 1. Go to the **ShelfMate GitHub Repository**:  
-   - Visit: `https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate`   
+   - Visit: `[https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate)`   
 2. Click the **"Code"** button.
 3. Select **"Download ZIP"**.
 4. Extract the downloaded ZIP file to your preferred location.
