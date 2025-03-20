@@ -1,5 +1,3 @@
-# Deployment Documentation 
-
 This guide covers the steps to deploy **ShelfMate** locally, including installation via **GitHub Web UI** and **Git CLI**.
 
 ---
