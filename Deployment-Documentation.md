@@ -28,14 +28,19 @@ You can download the project either via the **GitHub Web UI** or **Git CLI**.
 
 ### **2.1 Method 1: Downloading via GitHub Web UI**  
 1. Go to the **ShelfMate GitHub Repository**:  
-   - Visit: [ShelfMate GitHub Repository](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate)   
-2. Click the **"Code"** button.
-3. Select **"Download ZIP"**.
+   - Visit: [ShelfMate GitHub Releases](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/releases)
+2. Scroll down to the **"Assets"** section of the latest release.
+3. Select **"ShelfMateProject.zip"** and download to your local environment.
 4. Extract the downloaded ZIP file to your preferred location.
 5. Open a terminal and navigate to the extracted folder using:  
 
    ```sh
    cd /path/to/extracted-folder
+   ```
+6. Run the following command in the terminal window:
+
+   ```sh
+   dotnet ShelfMate.dll
    ```
 
 ### **2.2 Method 2: Cloning via Git CLI**  
