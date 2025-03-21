@@ -100,15 +100,6 @@ To pull the latest changes from GitHub:
 ```sh
 git pull origin main
 ```
-
-If you have local changes, commit them before pulling:  
-
-```sh
-git add .
-git commit -m "Your commit message"
-git pull origin main
-```
-
 ---
 
 ## **5. Troubleshooting**  
