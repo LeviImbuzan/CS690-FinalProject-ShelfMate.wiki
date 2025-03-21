@@ -51,6 +51,12 @@ You can download the project either via the **GitHub Web UI** or **Git CLI**.
    git clone https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate.git
    cd ShelfMate
    ```
+3. Open a terminal window and run the following command:
+
+
+   ```sh
+   dotnet run
+   ```
 
 ---
 
