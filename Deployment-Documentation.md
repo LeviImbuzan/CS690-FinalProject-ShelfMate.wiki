@@ -49,7 +49,7 @@ You can download the project either via the **GitHub Web UI** or **Git CLI**.
 
    ```sh
    git clone https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate.git
-   cd CS690-FinalProject-ShelfMate/ShelfMateProject
+   cd CS690-FinalProject-ShelfMate/ShelfMateProject/ShelfMate
    ```
 ---
 
