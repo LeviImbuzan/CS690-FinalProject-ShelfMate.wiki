@@ -49,12 +49,12 @@ You can download the project either via the **GitHub Web UI** or **Git CLI**.
 1. Open a terminal and navigate to the desired installation directory.  
 2. Clone the repository:  
 
-   ```sh
-   git clone https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate.git
+```sh
+git clone https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate.git
 ```
 ```sh
-   cd CS690-FinalProject-ShelfMate/ShelfMateProject/ShelfMate
-   ```
+cd CS690-FinalProject-ShelfMate/ShelfMateProject/ShelfMate
+```
 ---
 
 ## **3. Building and Running ShelfMate**  
