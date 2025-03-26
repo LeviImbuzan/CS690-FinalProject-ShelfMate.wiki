@@ -99,7 +99,7 @@ zip -r ShelfMateProject.zip *
 1. On GitHub, go to the **Releases** section of the repository.
 2. Click **Create a new release**.
 3. Attach the zip file to the release.
-4. Tag the release with an appropriate version (e.g., `v1.0.0`).
+4. Tag the release with an appropriate version (e.g., `v4.0.0`).
 5. Add release notes that describe new features, changes, or fixes included in the release.
 
 ---
