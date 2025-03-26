@@ -59,7 +59,7 @@ After testing your changes locally:
 3. Wait for the **code review** by another developer before proceeding to merge.
 
 ### 4. Merging a Pull Request After Review
-Once your pull request has been reviewed and feedback has been addressed, follow these steps to merge the request:
+Your pull request will need to be reviewed by one other person. Once it has been reviewed and feedback has been addressed, follow these steps to merge the request:
 
 1. **Ensure all checks have passed** (e.g., tests, linters, etc.).
 2. **Address any review comments**:
