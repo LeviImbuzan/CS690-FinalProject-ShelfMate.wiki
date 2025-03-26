@@ -116,5 +116,3 @@ ShelfMate provides several options for managing your book library:
 - Use **"Save New Page Number"** frequently to avoid losing your reading position.
 
 ---
-
-That’s it! Enjoy using **ShelfMate** to track your books efficiently. Let me know if you need any improvements!
