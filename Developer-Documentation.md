@@ -22,6 +22,8 @@ The testing framework used to write and run unit tests for the project.
 To clone the project to your local machine, run the following command:
 ```bash
 git clone https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate.git
+```
+```bash
 cd CS690-FinalProject-ShelfMate/ShelfMateProject/ShelfMate
 ```
 ---
@@ -32,6 +34,8 @@ cd CS690-FinalProject-ShelfMate/ShelfMateProject/ShelfMate
 Navigate to the solution directory where the project test files are located and run:
 ```bash
 cd CS690-FinalProject-ShelfMate/ShelfMateProject/ShelfMate.Tests
+```
+```bash
 dotnet test
 ```
 This will execute all unit tests in the project.
