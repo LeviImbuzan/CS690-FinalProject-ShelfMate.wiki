@@ -84,6 +84,12 @@ dotnet publish
 
 ### 2. Create a Zip File
 After building the application, navigate to the output folder containing the compiled `.dll` and other necessary files. Zip this folder for distribution.
+```bash
+cd CS690-FinalProject-ShelfMate/ShelfMateProject/ShelfMate/bin/Release/net8.0
+```
+```bash
+zip -r ShelfMateProject.zip *
+```
 
 ### 3. Create a GitHub Release
 1. On GitHub, go to the **Releases** section of the repository.
