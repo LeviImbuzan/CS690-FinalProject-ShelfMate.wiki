@@ -1,5 +1,5 @@
 ## Purpose
-This guide is for future developers (or yourself) to replicate the project environment, set up the development process, and maintain the **ShelfMate** project efficiently.
+This guide is for future developers to replicate the project environment, set up the development process, and maintain/update the **ShelfMate** project efficiently.
 
 ---
 
