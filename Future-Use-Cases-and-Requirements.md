@@ -44,8 +44,8 @@ A Software Composition Analysis (SCA) tool is used to monitor all third-party li
 - Critical vulnerabilities will prevent merging or deployment until resolved.  
 
 ### Functional Requirements:
-- **FFR5**: **SCA Integration** – The SCA tool must automatically scan dependencies during the build process and on each pull request.
-- **FFR6**: **Real-Time Alerts** – The system should notify developers immediately about vulnerabilities found in third-party libraries.
+- [**FFR5**: **SCA Integration**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/37) – The SCA tool must automatically scan dependencies during the build process and on each pull request.
+- [**FFR6**: **Real-Time Alerts**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/38) – The system should notify developers immediately about vulnerabilities found in third-party libraries.
   
 ### Non-Functional Requirement:
-- **FNFR3**: **Scalability** – The SCA tool must handle up to 100 dependencies without performance degradation, providing results within 3 minutes.
+- [**FNFR3**: **Scalability**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/39) – The SCA tool must handle up to 100 dependencies without performance degradation, providing results within 3 minutes.
