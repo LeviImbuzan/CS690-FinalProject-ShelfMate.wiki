@@ -8,11 +8,11 @@ Integrate a Static Application Security Testing (SAST) tool into the continuous 
 - Issues can be fixed before deployment to production.  
 
 ### Functional Requirements:
-- **FR1**: **SAST Integration** – The application must automatically trigger the SAST tool during the build process.
-- **FR2**: **Security Alerts** – The system should generate alerts for any critical or high vulnerabilities detected in the source code.
+- [**FFR1**: **SAST Integration**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/31) – The application must automatically trigger the SAST tool during the build process.
+- [**FFR2**: **Security Alerts**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/32) – The system should generate alerts for any critical or high vulnerabilities detected in the source code.
   
 ### Non-Functional Requirement:
-- **NFR1**: **Response Time** – Vulnerability scan results should be available within 5 minutes of build completion.
+- [**FNFR1**: **Response Time**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/33) – Vulnerability scan results should be available within 5 minutes of build completion.
 
 ---
 
@@ -26,11 +26,11 @@ A Dynamic Application Security Testing (DAST) tool is integrated into the stagin
 - The tool performs regular scans to ensure security during the lifecycle.  
 
 ### Functional Requirements:
-- **FR3**: **DAST Integration** – The DAST tool must be executed automatically when the application is deployed to staging.
-- **FR4**: **Vulnerability Reports** – The system should generate a report with identified vulnerabilities and their severity levels.
+- [**FFR3**: **DAST Integration**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/34) – The DAST tool must be executed automatically when the application is deployed to staging.
+- [**FFR4**: **Vulnerability Reports**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/35) – The system should generate a report with identified vulnerabilities and their severity levels.
   
 ### Non-Functional Requirement:
-- **NFR2**: **Scan Frequency** – DAST scans should be run at least once a week and before each production release.
+- [**FNFR2**: **Scan Frequency**](https://github.com/LeviImbuzan/CS690-FinalProject-ShelfMate/issues/36) – DAST scans should be run at least once a week and before each production release.
 
 ---
 
@@ -44,8 +44,8 @@ A Software Composition Analysis (SCA) tool is used to monitor all third-party li
 - Critical vulnerabilities will prevent merging or deployment until resolved.  
 
 ### Functional Requirements:
-- **FR5**: **SCA Integration** – The SCA tool must automatically scan dependencies during the build process and on each pull request.
-- **FR6**: **Real-Time Alerts** – The system should notify developers immediately about vulnerabilities found in third-party libraries.
+- **FFR5**: **SCA Integration** – The SCA tool must automatically scan dependencies during the build process and on each pull request.
+- **FFR6**: **Real-Time Alerts** – The system should notify developers immediately about vulnerabilities found in third-party libraries.
   
 ### Non-Functional Requirement:
-- **NFR3**: **Scalability** – The SCA tool must handle up to 100 dependencies without performance degradation, providing results within 3 minutes.
+- **FNFR3**: **Scalability** – The SCA tool must handle up to 100 dependencies without performance degradation, providing results within 3 minutes.
