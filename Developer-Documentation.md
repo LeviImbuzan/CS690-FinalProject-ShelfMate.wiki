@@ -81,7 +81,11 @@ Your pull request will need to be reviewed by one other person. Once it has been
 ## Creating a Release
 
 ### 1. Build the Application
-To build the application, use the following command:
+To build the application, navigate to the project directory:
+```bash
+cd CS690-FinalProject-ShelfMate/ShelfMateProject/ShelfMate
+```
+Then use the following command:
 ```bash
 dotnet publish
 ```
