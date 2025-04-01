@@ -28,7 +28,15 @@ Welcome to **ShelfMate**, a simple and efficient book-tracking application. This
 
 ShelfMate provides several options for managing your book library:
 
-### **2.1 Adding a New Book**  
+### **2.1 Search for a Book**  
+1. Select **"Search for a Book"** from the menu.  
+2. Enter the **Book Title** or **Author Name**.  
+3. The application will search through your library and display matching results. If no matches are found, you will be informed.  
+4. Once a book is found, you can view its details or return to the main menu.
+
+![SearchBook](https://github.com/user-attachments/assets/9bc9760b-5b75-41fb-9952-0ef857522461)
+
+### **2.2 Adding a New Book**  
 1. Select **"Add New Book"** from the menu.  
 2. Enter the book’s **Title, Author, Genre**.  
 3. Choose its **Status** from:  
@@ -42,7 +50,7 @@ ShelfMate provides several options for managing your book library:
 
 ---
 
-### **2.2 Viewing Books**  
+### **2.3 Viewing Books**  
 
 #### **View All Books**  
 - Select **"View All Books"** from the menu to see all books in your library.  
@@ -62,7 +70,7 @@ ShelfMate provides several options for managing your book library:
 
 ---
 
-### **2.3 Updating a Book’s Status**  
+### **2.4 Updating a Book’s Status**  
 1. Select **"Edit Book Status"** from the menu.  
 2. Choose a book from the list.  
 3. Select a new status from the available options.  
@@ -72,7 +80,7 @@ ShelfMate provides several options for managing your book library:
 
 ---
 
-### **2.4 Managing Page Numbers**  
+### **2.5 Managing Page Numbers**  
 
 #### **Check Current Page Number**  
 1. Select **"View or Save Page Number"** from the menu.  
